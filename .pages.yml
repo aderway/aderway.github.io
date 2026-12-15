@@ -1,0 +1,69 @@
+media:
+  input: images
+  output: images
+
+content:
+  - name: works
+    label: Artwork
+    type: file
+    path: data/works.json
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+        description: Short name of the piece, like "Pitcher" or "Tea cups"
+      - name: description
+        label: Details
+        type: text
+        description: Method, clay and firing, like "Wheel thrown stoneware, wood fired in a train kiln to cone 10"
+      - name: firing
+        label: Firing
+        type: select
+        description: Used for the filter buttons above the gallery
+        options:
+          values: [Wood fired, Gas fired, Electric]
+      - name: year
+        label: Year
+        type: number
+      - name: images
+        label: Photos
+        type: image
+        list: true
+        description: The first photo is the one shown in the gallery
+
+  - name: site
+    label: About and contact
+    type: file
+    path: data/site.json
+    fields:
+      - name: name
+        label: Name
+        type: string
+      - name: tagline
+        label: Tagline
+        type: string
+        description: Small word next to the name, like "Ceramics"
+      - name: intro
+        label: Headline
+        type: text
+        description: The large sentence at the top of the page
+      - name: about
+        label: About text
+        type: text
+        description: Leave an empty line between paragraphs
+      - name: about_image
+        label: About photo
+        type: image
+      - name: email
+        label: Email
+        type: string
+      - name: instagram
+        label: Instagram handle
+        type: string
+        description: Just the handle, without the @
+      - name: location
+        label: Location
+        type: string
+        description: Optional, like "Brooklyn, NY"

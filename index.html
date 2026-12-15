@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amanda · Ceramics</title>
+<meta name="claude:search" content="A ceramics portfolio website showing wheel thrown stoneware pots: mugs, jars, pitchers, tea cups. Visitors browse a photo grid, filter by firing method, and open pieces in a full screen viewer. Warm off white page with serif headings and an about and contact section. Also an artist portfolio or gallery site.">
+<meta name="description" content="Wheel thrown stoneware by Amanda, wood fired in anagama and train kilns.">
+<meta property="og:title" content="Amanda · Ceramics">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/2026-pitcher-1.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Home">
+    <span class="brand-name" data-site="name">Amanda</span>
+    <span class="brand-tag" data-site="tagline">Ceramics</span>
+  </a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="intro">
+    <h1 data-site="intro">Wheel thrown stoneware, wood fired in anagama and train kilns.</h1>
+  </section>
+
+  <section id="work" class="work" aria-label="Work">
+    <div class="filters" role="group" aria-label="Filter by firing"></div>
+    <ul class="grid"></ul>
+    <noscript><p class="note">Turn on JavaScript to see the gallery.</p></noscript>
+  </section>
+
+  <section id="about" class="about">
+    <figure class="about-figure"><img alt="" loading="lazy"></figure>
+    <div class="about-text">
+      <h2>About</h2>
+      <div class="about-body"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Get in touch</h2>
+    <p class="contact-lead">For commissions, purchases, or just to talk about clay.</p>
+    <ul class="contact-links"></ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span>© <span class="year"></span> <span data-site="name">Amanda</span></span>
+  <a href="#top">Back to top</a>
+</footer>
+
+<dialog class="lightbox" aria-label="Artwork viewer">
+  <button class="lb-close" aria-label="Close">Close</button>
+  <button class="lb-prev" aria-label="Previous piece"><span aria-hidden="true">←</span></button>
+  <button class="lb-next" aria-label="Next piece"><span aria-hidden="true">→</span></button>
+  <figure class="lb-figure">
+    <div class="lb-stage"><img class="lb-img" alt=""></div>
+    <figcaption class="lb-caption">
+      <div class="lb-head"><span class="lb-title"></span><span class="lb-count"></span></div>
+      <p class="lb-desc"></p>
+      <div class="lb-views"></div>
+    </figcaption>
+  </figure>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
